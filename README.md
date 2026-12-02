@@ -2,8 +2,6 @@
 
 Junior Python / Django developer based in Oulu, Finland. I build web applications and REST APIs with Django and like to ship them with tests, CI and a working deployment.
 
-Open to trainee and junior developer roles in Finland.
-
 ## Projects
 
 - **[d20](https://github.com/kateryna-che/d20)**: a campaign manager for tabletop RPG groups. Django, HTMX and PostgreSQL, with tests, Black and Ruff running in CI. [Live demo](https://d20-f3y6.onrender.com/)
